@@ -2,7 +2,7 @@ PeMS Data Clearinghouse data-set:
 * Type: Station 5-Minute
 * District: 11
 * SQL table: [pems].[station_five_minute]
-* Aggregator: [pems].[sp_agg_station_five_minute]
+* Aggregators: [pems].[sp_agg_station_five_minute_flow] and [pems].[sp_agg_station_five_minute_speed]
 * Data Loaded: All available 2016 and 2018-2020 data-sets
 
 The Station 5-Minute data-set provides estimates of the total traffic flow ([total_flow]) and average speed ([average_speed]) within each 5-minute period within each day.
