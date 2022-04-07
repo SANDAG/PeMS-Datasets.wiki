@@ -3,7 +3,7 @@ PeMS Data Clearinghouse data-set:
 * District: 11
 * SQL table: [pems].[station_day]
 * Aggregator: [pems].[fn_agg_station_day]
-* Data Loaded: All available 2014-2020, Jan-March 2022 data-sets
+* Data Loaded: All available 2014-2020 and Jan-March 2022 data-sets
 
 The Station Day data-set provides estimates of the total traffic flow ([total_flow]) for each day.
 
